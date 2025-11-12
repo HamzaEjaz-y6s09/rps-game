@@ -16,5 +16,25 @@ A simple Python command-line game.
 
 
 
+\## Example
+
+
+
+You: rock  
+
+Computer: scissors  
+
+Result: You win!
+
+
+
+Tip: You can type r/p/s instead of the full word.
+
+
+
+
+
+
+
 
 
